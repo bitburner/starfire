@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STARFIRE — Arcade Shooter</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #05060a;
+    overflow: hidden;
+    font-family: "Courier New", monospace;
+  }
+  #wrap {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    background: #05060a;
+    box-shadow: 0 0 60px rgba(60, 120, 255, .18);
+  }
+  #hint {
+    position: fixed; bottom: 8px; left: 0; right: 0;
+    text-align: center; color: #3a4a6a; font-size: 12px;
+    letter-spacing: 1px; user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="480" height="720"></canvas></div>
+<div id="hint">ARROWS / WASD move &nbsp;·&nbsp; SPACE fire &nbsp;·&nbsp; X bomb &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M mute</div>
+<script src="js/atlas.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
